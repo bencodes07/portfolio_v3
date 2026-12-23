@@ -35,7 +35,7 @@
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.15.0",
     "postcss": "^8.5.35",
-    "sass": "^1.109.0",
+    "sass": "^2.2.0",
     "tailwindcss": "^4.3.3",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "typescript-eslint": "^8.76.0",
